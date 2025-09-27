@@ -1,0 +1,5 @@
+{
+  "projects": {
+    "default": "webext-firebase-selfhost"
+  }
+}

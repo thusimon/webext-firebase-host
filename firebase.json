@@ -1,0 +1,24 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "**/*.crx",
+        "headers": [
+          { "key": "Content-Type", "value": "application/x-chrome-extension" }
+        ]
+      },
+      {
+        "source": "**/*.xml",
+        "headers": [
+          { "key": "Content-Type", "value": "text/xml" }
+        ]
+      }
+    ]
+  }
+}
